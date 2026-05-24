@@ -1,0 +1,1000 @@
+/* ==========================================================================
+   1. BASE STYLES & TYPOGRAPHY
+   ========================================================================== */
+body {
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    color: #333;
+    background-color: #fff;
+}
+
+/* ==========================================================================
+   2. HEADER, NAVIGATION & UTILITIES
+   ========================================================================== */
+/* Top Utility Bar */
+.top-bar {
+    background-color: #2b2361;
+    font-size: 0.9rem;
+}
+.top-bar a {
+    transition: opacity 0.2s;
+}
+.top-bar a:hover {
+    opacity: 0.8;
+}
+
+/* Header Search & Utilities */
+.search-input {
+    background-color: #f5f6f9 !important;
+}
+.header-utils a {
+    font-size: 0.85rem;
+    letter-spacing: 0.5px;
+    color: #6c757d;
+    transition: color 0.2s;
+}
+.header-utils a:hover {
+    color: #2b2361;
+}
+
+/* Navigation Menu */
+.navbar-nav .nav-link {
+    font-size: 0.95rem;
+    letter-spacing: 0.5px;
+    padding-left: 15px !important;
+    padding-right: 15px !important;
+    transition: color 0.2s;
+}
+.navbar-nav .nav-link.active-nav {
+    color: #ff4d4d !important;
+}
+
+/* ==========================================================================
+   2. HEADER, NAVIGATION & UTILITIES
+   ========================================================================== */
+/* Sticky Navbar Wrapper */
+.navbar-wrapper {
+    position: sticky;
+    top: 0;
+    z-index: 1030; /* Ensures it stays on top of all section backgrounds and images */
+    background-color: #ffffff; /* Prevents underlying text from showing through */
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05); /* Adds a subtle depth separator when scrolling */
+}
+
+/* Navigation Menu & Hover Effects */
+/* Base navigation text color */
+.navbar-nav .nav-link {
+    font-size: 0.95rem;
+    letter-spacing: 0.5px;
+    padding-left: 15px !important;
+    padding-right: 15px !important;
+    position: relative;
+    color: #2b2361 !important;
+    transition: color 0.3s ease;
+}
+
+/* Hover State & Active State Text Color */
+.navbar-nav .nav-link:hover,
+.navbar-nav .nav-link.active-nav {
+    color: #ff5b37 !important; 
+}
+
+/* Base line underline structure */
+.navbar-nav .nav-link::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 2px;
+    bottom: 0;
+    left: 15px;
+    background-color: #ff5b37;
+    transition: width 0.3s ease;
+}
+
+/* Show full underline if link is hovered OR if it has the active-nav class */
+.navbar-nav .nav-link:hover::after,
+.navbar-nav .nav-link.active-nav::after {
+    width: calc(100% - 30px);
+}
+
+.header-utils a.text-danger:hover {
+    color: #dc3545 !important; /* Forces standard energetic red on hover */
+    transform: scale(1.1);
+    display: inline-block;
+}
+
+/* ==========================================================================
+   3. HERO CANVAS SECTION
+   ========================================================================== */
+.hero-section {
+    background: #ffffff;
+    background-image: radial-gradient(circle at bottom left, rgba(255, 122, 0, 0.08) 0%, rgba(255, 255, 255, 0) 55%);
+    min-height: 580px;
+    display: flex;
+    align-items: center;
+}
+.hero-title {
+    color: #2b2361;
+    font-weight: 700;
+    font-size: 3.8rem;
+    letter-spacing: -0.5px;
+}
+.hero-text {
+    color: #69658a;
+    font-size: 1.1rem;
+    line-height: 1.7;
+    max-width: 520px;
+}
+.btn-hero-outline {
+    border: 1.5px solid #2b2361;
+    color: #2b2361;
+    padding: 10px 28px;
+    border-radius: 6px;
+    font-weight: 600;
+    font-size: 0.85rem;
+    letter-spacing: 0.5px;
+    transition: all 0.3s ease;
+    background: transparent;
+}
+.btn-hero-outline:hover {
+    background-color: #2b2361;
+    color: #fff;
+}
+
+/* Custom Slider Dots */
+.dot-indicator {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background-color: #cbd5e1;
+    display: inline-block;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+.dot-indicator.active {
+    background-color: #ff4d4d;
+    transform: scale(1.2);
+    box-shadow: 0 0 0 4px rgba(255, 77, 77, 0.2);
+}
+
+/* ==========================================================================
+   4. CATEGORIES SECTION
+   ========================================================================== */
+.categories-section {
+    background-color: #ffffff;
+}
+.orange-line {
+    width: 24px;
+    height: 2px;
+    background-color: #ff5b37;
+    display: inline-block;
+    vertical-align: middle;
+}
+.category-badge-text {
+    color: #ff5b37;
+    font-size: 0.85rem;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+}
+.categories-section h2 {
+    color: #2b2361;
+    font-weight: 700;
+    font-size: 2rem;
+}
+.categories-desc {
+    color: #8c89a8;
+    font-size: 0.95rem;
+    line-height: 1.6;
+}
+
+/* Round Slider/Navigation Arrows */
+.btn-nav-circle {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    border: 1px solid #e2e8f0;
+    background-color: #ffffff;
+    color: #94a3b8;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.2s ease;
+}
+.btn-nav-circle.active-btn {
+    background-color: #ff5b37;
+    border-color: #ff5b37;
+    color: #ffffff;
+}
+.btn-nav-circle:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+}
+
+/* Category Grid Cards */
+.category-card {
+    border: none;
+    background: transparent;
+    transition: transform 0.3s ease;
+}
+.category-card:hover {
+    transform: translateY(-5px);
+}
+.category-card img {
+    border-radius: 12px;
+    object-fit: cover;
+    height: 220px;
+    width: 100%;
+}
+.category-card h3 {
+    color: #2b2361;
+    font-size: 1.25rem;
+    font-weight: 600;
+}
+.category-card p {
+    color: #94a3b8;
+    font-size: 0.88rem;
+    line-height: 1.6;
+}
+.btn-view-more {
+    border: 1.5px solid #2b2361;
+    color: #2b2361;
+    padding: 10px 28px;
+    border-radius: 6px;
+    font-weight: 600;
+    font-size: 0.85rem;
+    letter-spacing: 0.5px;
+    background: transparent;
+    transition: all 0.3s ease;
+}
+.btn-view-more:hover {
+    background-color: #2b2361;
+    color: #ffffff;
+}
+
+/* ==========================================================================
+   5. EBOOK PROMO SECTION
+   ========================================================================== */
+.ebook-section {
+    background: #ffffff;
+    background-image: radial-gradient(circle at top left, rgba(255, 122, 0, 0.05) 0%, rgba(255, 255, 255, 0) 50%);
+}
+.ebook-section h2 {
+    color: #2b2361;
+    font-weight: 700;
+    font-size: 2.2rem;
+    line-height: 1.3;
+}
+.ebook-text {
+    color: #69658a;
+    font-size: 1rem;
+    line-height: 1.7;
+    max-width: 540px;
+}
+.cta-form-container {
+    max-width: 480px;
+    box-shadow: 0 10px 25px rgba(43, 35, 97, 0.05);
+    border-radius: 8px;
+    overflow: hidden;
+}
+.cta-input {
+    border: 1px solid #e2e8f0;
+    border-right: none;
+    font-size: 0.9rem;
+    padding-left: 20px;
+    color: #333;
+    background-color: #ffffff;
+}
+.cta-input:focus {
+    box-shadow: none;
+    border-color: #e2e8f0;
+}
+.cta-input::placeholder {
+    color: #cbd5e1;
+}
+.btn-cta-submit {
+    background-color: #ff5b37;
+    color: #ffffff;
+    font-weight: 600;
+    font-size: 1rem;
+    padding: 12px 35px;
+    border: none;
+    transition: background-color 0.2s ease;
+}
+.btn-cta-submit:hover {
+    background-color: #e04a27;
+    color: #ffffff;
+}
+.ebook-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    min-height: 400px;
+}
+
+/* ==========================================================================
+   6. NEW RELEASE SECTION (HORIZONTAL SCROLL TRACK)
+   ========================================================================== */
+.new-release-section {
+    background-color: #ffffff;
+}
+.sub-title-text {
+    color: #94a3b8;
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+}
+.new-release-section h2 {
+    color: #2b2361;
+    font-weight: 700;
+    font-size: 2.2rem;
+    position: relative;
+    display: inline-block;
+}
+
+/* Subtle accent lines on either side of the section heading */
+.new-release-section h2::before,
+.new-release-section h2::after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    width: 60px;
+    height: 1px;
+    background-color: #e2e8f0;
+}
+.new-release-section h2::before { right: 100%; margin-right: 20px; }
+.new-release-section h2::after { left: 100%; margin-left: 20px; }
+
+/* Book Product Cards */
+.book-card {
+    border: none;
+    background: transparent;
+    text-align: center;
+}
+.book-img-container {
+    position: relative;
+    border: 1px solid #f1f5f9;
+    border-radius: 4px;
+    padding: 25px;
+    background-color: #ffffff;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.02);
+    overflow: hidden;
+    transition: box-shadow 0.3s ease;
+}
+.book-card:hover .book-img-container {
+    box-shadow: 0 10px 25px rgba(43, 35, 97, 0.08);
+}
+.book-img-container img {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 3/4;
+    object-fit: cover;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* Hover Add To Cart Overlay Button */
+.add-cart-overlay {
+    position: absolute;
+    bottom: -60px; 
+    left: 0;
+    width: 100%;
+    padding: 0 25px;
+    transition: bottom 0.35s cubic-bezier(0.25, 1, 0.5, 1);
+    z-index: 2;
+}
+.book-card:hover .add-cart-overlay {
+    bottom: 25px; 
+}
+.btn-add-cart {
+    background-color: #ff5b37;
+    color: #ffffff;
+    border: none;
+    width: 100%;
+    padding: 10px 0;
+    font-weight: 600;
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    border-radius: 2px;
+    transition: background-color 0.2s ease;
+}
+.btn-add-cart:hover {
+    background-color: #e04a27;
+    color: #ffffff;
+}
+.book-title {
+    color: #2b2361;
+    font-size: 1.05rem;
+    font-weight: 700;
+    margin-top: 15px;
+    margin-bottom: 4px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+.book-author {
+    color: #94a3b8;
+    font-size: 0.8rem;
+    margin-bottom: 8px;
+}
+.book-price {
+    color: #ff5b37;
+    font-weight: 700;
+    font-size: 1rem;
+}
+.link-view-all {
+    color: #ff5b37;
+    font-weight: 600;
+    font-size: 0.9rem;
+    transition: color 0.2s;
+}
+.link-view-all:hover {
+    color: #e04a27 !important;
+}
+
+/* Horizontal Scroll Wrapper System without visible scrollbar */
+.scroll-container-row {
+    display: flex;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    overflow-y: hidden;
+    padding-bottom: 20px;
+    scroll-behavior: smooth;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none; /* Firefox */
+    -ms-overflow-style: none;  /* IE and Edge */
+}
+.scroll-container-row::-webkit-scrollbar {
+    display: none; /* Chrome, Safari, Opera */
+}
+.scroll-item-col {
+    flex: 0 0 auto;
+    width: 25%; /* Shows exactly 4 cards on desktop windows */
+}
+
+/* ==========================================================================
+   7. FEATURED BOOK SECTION
+   ========================================================================== */
+.featured-section {
+    background: #ffffff;
+    background-image: radial-gradient(circle at bottom left, rgba(255, 122, 0, 0.06) 0%, rgba(255, 255, 255, 0) 50%);
+}
+.featured-label {
+    color: #2b2361;
+    font-size: 2.2rem;
+    font-weight: 700;
+    letter-spacing: -0.5px;
+}
+.orange-divider {
+    width: 45px;
+    height: 2px;
+    background-color: #ff5b37;
+    margin-top: 15px;
+    margin-bottom: 12px;
+}
+.featured-author {
+    color: #94a3b8;
+    font-size: 0.75rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+.featured-title {
+    color: #2b2361;
+    font-size: 1.6rem;
+    font-weight: 700;
+}
+.featured-desc {
+    color: #69658a;
+    font-size: 0.95rem;
+    line-height: 1.7;
+    max-width: 480px;
+}
+.featured-price {
+    color: #ff5b37;
+    font-weight: 700;
+    font-size: 1.3rem;
+}
+.featured-book-shadow {
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.08), 0 5px 15px rgba(0, 0, 0, 0.04);
+    border-radius: 4px;
+    transition: transform 0.3s ease;
+}
+.featured-book-shadow:hover {
+    transform: scale(1.015);
+}
+.btn-featured-more {
+    border: 1.5px solid #2b2361;
+    color: #2b2361;
+    padding: 10px 28px;
+    border-radius: 6px;
+    font-weight: 600;
+    font-size: 0.85rem;
+    letter-spacing: 0.5px;
+    background: transparent;
+    transition: all 0.3s ease;
+}
+.btn-featured-more:hover {
+    background-color: #2b2361;
+    color: #ffffff;
+}
+
+/* ==========================================================================
+   8. FLASH SALE DEAL BOX STYLES
+   ========================================================================== */
+.deal-container-card {
+    background-color: #fff1ed; 
+    border-radius: 20px;
+    padding: 60px;
+    overflow: hidden;
+}
+.deal-container-card h2 {
+    color: #2b2361;
+    font-weight: 700;
+    font-size: 2.5rem;
+    line-height: 1.3;
+}
+.deal-desc {
+    color: #69658a;
+    font-size: 1rem;
+    line-height: 1.7;
+    max-width: 480px;
+}
+
+/* Countdown Clock Display Grid */
+.countdown-block {
+    text-align: center;
+    min-width: 65px;
+}
+.countdown-digits {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: #ff5b37;
+    line-height: 1;
+    margin-bottom: 5px;
+}
+.countdown-label {
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #2b2361;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+.deal-book-stack-img {
+    max-height: 380px;
+    width: auto;
+    object-fit: contain;
+    filter: drop-shadow(0 15px 25px rgba(0,0,0,0.08));
+}
+
+/* ==========================================================================
+   9. NEWSLETTER FORM SECTION
+   ========================================================================== */
+.newsletter-section {
+    background-color: #f8fafc; 
+}
+.newsletter-title {
+    color: #1e293b;
+    font-weight: 700;
+    font-size: 2.6rem;
+    line-height: 1.2;
+}
+.newsletter-desc {
+    color: #64748b;
+    font-size: 0.95rem;
+    line-height: 1.6;
+}
+.newsletter-form {
+    position: relative;
+    border-bottom: 1px solid #94a3b8; 
+    padding-bottom: 5px;
+}
+.newsletter-input {
+    border: none !important;
+    background: transparent !important;
+    padding: 10px 80px 10px 0;
+    font-size: 0.9rem;
+    color: #333;
+    border-radius: 0;
+}
+.newsletter-input:focus {
+    box-shadow: none;
+    color: #000;
+}
+.newsletter-input::placeholder {
+    color: #94a3b8;
+    opacity: 0.8;
+}
+.btn-newsletter-send {
+    position: absolute;
+    right: 0;
+    bottom: 5px;
+    background: transparent;
+    border: none;
+    color: #ff5b37;
+    font-weight: 700;
+    font-size: 0.9rem;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    padding: 10px 0;
+    transition: color 0.2s ease, transform 0.2s ease;
+}
+.btn-newsletter-send i {
+    font-size: 1rem;
+    transition: transform 0.2s ease;
+}
+.btn-newsletter-send:hover {
+    color: #e04a27;
+}
+.btn-newsletter-send:hover i {
+    transform: translate(3px, -2px); 
+}
+
+/* ==========================================================================
+   10. BLOGS SECTION
+   ========================================================================== */
+.blog-section {
+    background-color: #ffffff;
+}
+.section-title {
+    color: #2b2361;
+    font-weight: 700;
+    font-size: 2.2rem;
+}
+.blog-card {
+    position: relative;
+    overflow: hidden;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.03);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.blog-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 25px rgba(43, 35, 97, 0.1);
+}
+.blog-img {
+    width: 100%;
+    height: 320px;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.4s ease, filter 0.3s ease;
+}
+.blog-card:hover .blog-img {
+    transform: scale(1.03);
+    filter: brightness(55%);
+}
+.blog-overlay {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    padding: 30px 25px;
+    background: linear-gradient(to top, rgba(0, 0, 0, 0.9) 0%, rgba(0, 0, 0, 0.4) 60%, rgba(0, 0, 0, 0) 100%);
+    z-index: 2;
+    transition: opacity 0.3s ease;
+}
+.blog-title {
+    color: #ffffff;
+    font-size: 1.25rem;
+    font-weight: 600;
+}
+.blog-excerpt {
+    color: rgba(255, 255, 255, 0.8);
+    font-size: 0.88rem;
+    line-height: 1.5;
+}
+
+/* --- Read More Button States --- */
+.read-more-container {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%) scale(0.95); 
+    z-index: 3;
+    opacity: 0; 
+    pointer-events: none; 
+    transition: opacity 0.35s ease, transform 0.35s ease;
+}
+.blog-card:hover .read-more-container {
+    opacity: 1;
+    pointer-events: auto;
+    transform: translate(-50%, -50%) scale(1);
+}
+.read-more-btn {
+    border: 1px solid rgba(255, 255, 255, 0.9);
+    color: #ffffff;
+    background: transparent;
+    padding: 10px 24px;
+    border-radius: 0; 
+    font-size: 0.85rem;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    transition: all 0.2s ease;
+}
+.read-more-btn:hover {
+    background-color: #ffffff;
+    color: #2b2361;
+    border-color: #ffffff;
+}
+
+/* ==========================================================================
+   11. GLOBAL FOOTER SECTION STYLES
+   ========================================================================== */
+.main-footer {
+    background-color: #ffffff;
+    background-image: radial-gradient(circle at bottom right, rgba(255, 91, 55, 0.04) 0%, rgba(255, 255, 255, 0) 55%);
+    font-size: 0.9rem;
+}
+.footer-brand-text {
+    color: #69658a;
+    font-size: 0.95rem;
+    line-height: 1.7;
+}
+
+/* Social Icon Blocks */
+.footer-social-link {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 38px;
+    height: 38px;
+    background-color: #ff5b37;
+    color: #ffffff !important;
+    border-radius: 50%;
+    font-size: 0.95rem;
+    transition: background-color 0.2s ease, transform 0.2s ease;
+}
+.footer-social-link:hover {
+    background-color: #e04a27;
+    transform: translateY(-2px);
+}
+
+/* Column Link Headings */
+.footer-heading {
+    color: #ff5b37;
+    font-size: 1.1rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+.footer-links-list a {
+    color: #2b2361;
+    font-weight: 600;
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    transition: color 0.2s ease, padding-left 0.2s ease;
+}
+.footer-links-list a:hover {
+    color: #ff5b37 !important;
+    padding-left: 4px;
+}
+
+/* Dark mode overrides */
+.dark-mode body, .dark-mode {
+    background-color: #0b1220 !important;
+    color: #e6eef8 !important;
+}
+.dark-mode .top-bar {
+    background-color: #0f1724 !important;
+}
+.dark-mode .navbar-wrapper, .dark-mode .navbar, .dark-mode .main-footer {
+    background-color: #071126 !important;
+}
+.dark-mode .card, .dark-mode .blog-card, .dark-mode .category-card, .dark-mode .book-card {
+    background-color: #07162a !important;
+    color: #e6eef8 !important;
+    box-shadow: none !important;
+}
+.dark-mode .search-input, .dark-mode .cta-input {
+    background-color: #0b1a2a !important;
+    color: #dbe9fb !important;
+}
+.dark-mode .navbar-nav .nav-link { color: #cbd6e6 !important; }
+.dark-mode .navbar-nav .nav-link.active-nav, .dark-mode .navbar-nav .nav-link:hover { color: #ffa07a !important; }
+.dark-mode .dot-indicator { background-color: #253044; }
+.dark-mode .dot-indicator.active { background-color: #ff8a65; box-shadow: 0 0 0 4px rgba(255,138,101,0.12); }
+.dark-mode .btn-add-cart, .dark-mode .btn-cta-submit, .dark-mode .btn-hero-outline, .dark-mode .btn-view-more {
+    background-color: #ff7043 !important;
+    color: #071126 !important;
+}
+.dark-mode .blog-overlay { background: linear-gradient(to top, rgba(0,0,0,0.9), rgba(0,0,0,0.5)); }
+.dark-mode .footer-brand-text, .dark-mode .news-feed-desc, .dark-mode .categories-desc { color: #9fb0c8 !important; }
+
+
+/* Latest News Stack Item Rows */
+.news-feed-item {
+    display: flex;
+    gap: 15px;
+    align-items: flex-start;
+}
+.news-thumb-img {
+    width: 70px;
+    height: 70px;
+    object-fit: cover;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+.news-feed-title {
+    color: #ff5b37;
+    font-weight: 600;
+    font-size: 0.95rem;
+    line-height: 1.3;
+    margin-bottom: 4px;
+    transition: color 0.2s;
+}
+.news-feed-item:hover .news-feed-title {
+    color: #e04a27;
+}
+.news-feed-desc {
+    color: #69658a;
+    font-size: 0.82rem;
+    line-height: 1.4;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+.news-feed-date {
+    color: #cbd5e1;
+    font-size: 0.75rem;
+    font-weight: 500;
+}
+
+/* Bottom Copyright Legal Ribbon Bar */
+.footer-bottom-ribbon {
+    color: #2b2361;
+    font-weight: 500;
+}
+.footer-legal-links a {
+    color: #ff5b37;
+    font-weight: 600;
+    transition: color 0.2s;
+}
+.footer-legal-links a:hover {
+    color: #e04a27 !important;
+}
+
+/* ==========================================================================
+   12. MEDIA QUERIES & BREAKPOINTS SYSTEM
+   ========================================================================== */
+/* Tablets & Large Mobile Layout Layout Trackers (max-width: 992px) */
+@media (max-width: 992px) {
+    .scroll-item-col {
+        width: 33.333%; /* 3 cards visible */
+    }
+    .deal-container-card {
+        padding: 40px 30px;
+    }
+    .deal-container-card h2 {
+        font-size: 2rem;
+    }
+}
+
+/* Standard Mobile Responsive Views (max-width: 768px) */
+@media (max-width: 768px) {
+    /* Hero */
+    .hero-title {
+        font-size: 2.5rem;
+    }
+    .hero-section {
+        text-align: center;
+        padding-top: 50px;
+        padding-bottom: 50px;
+    }
+    .hero-text {
+        margin-left: auto;
+        margin-right: auto;
+    }
+    .dot-container {
+        justify-content: center !important;
+        margin-bottom: 2rem;
+    }
+
+    /* eBook */
+    .ebook-section h2 {
+        font-size: 1.8rem;
+    }
+    .ebook-img {
+        min-height: 300px;
+        max-height: 380px;
+    }
+
+    /* New Release Horizontal Row adjustments */
+    .new-release-section h2::before,
+    .new-release-section h2::after {
+        display: none; 
+    }
+    .add-cart-overlay {
+        position: relative;
+        bottom: 0 !important;
+        padding: 10px 0 0 0;
+        margin-top: 10px;
+    }
+    .book-img-container {
+        padding: 15px;
+    }
+    .scroll-item-col {
+        width: 50%; /* 2 cards visible */
+    }
+
+    /* Featured */
+    .featured-label {
+        font-size: 1.8rem;
+    }
+    .featured-section {
+        text-align: center;
+    }
+    .featured-desc, .orange-divider {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    /* Deals */
+    .deal-container-card {
+        text-align: center;
+    }
+    .deal-desc {
+        margin-left: auto;
+        margin-right: auto;
+    }
+    .countdown-row, .deal-dot-container {
+        justify-content: center !important;
+    }
+    .deal-book-stack-img {
+        max-height: 280px;
+        margin-top: 20px;
+    }
+
+    /* Newsletter */
+    .newsletter-section {
+        text-align: center;
+    }
+    .newsletter-title {
+        font-size: 2rem;
+        margin-bottom: 1.5rem;
+    }
+    .newsletter-form {
+        margin-top: 1.5rem;
+    }
+
+    /* Blogs mobile adjustments */
+    .section-title {
+        font-size: 1.8rem;
+    }
+    .blog-img {
+        height: 240px;
+    }
+    .read-more-container {
+        opacity: 1;
+        pointer-events: auto;
+        top: auto;
+        bottom: 85px;
+        left: 25px;
+        transform: none !important;
+    }
+    .blog-card:hover .read-more-container {
+        transform: none !important;
+    }
+    .blog-card .blog-img {
+        filter: brightness(65%);
+    }
+
+    /* Footer */
+    .main-footer {
+        text-align: center;
+    }
+    .footer-social-row {
+        justify-content: center !important;
+    }
+    .news-feed-item {
+        text-align: left;
+        justify-content: center;
+    }
+}
+
+/* Micro Device Viewport Limits (max-width: 480px) */
+@media (max-width: 480px) {
+    .scroll-item-col {
+        width: 100%; /* Single card layout stack */
+    }
+}
